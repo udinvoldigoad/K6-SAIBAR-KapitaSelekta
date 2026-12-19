@@ -18,6 +18,7 @@ SAIBAR (Sistem Informasi Risiko Banjir Rob Terpadu) menyajikan prakiraan risiko 
 
 - [Aplikasi SAIBAR](https://saibar.id)
 - [Repositori kode dan dokumentasi teknis](https://github.com/udinvoldigoad/SAIBAR)
+- [Repositori Laporan, Slide, dan Panduan Pengguna](https://github.com/udinvoldigoad/K6-SAIBAR-KapitaSelekta).
 
 ## Identitas kelompok
 
