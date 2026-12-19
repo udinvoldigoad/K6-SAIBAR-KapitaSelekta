@@ -4,7 +4,7 @@
 Program Studi S1 Teknik Informatika, Institut Teknologi Sumatera  
 Semester Ganjil 2026/2027
 
-SAIBAR (Sistem Informasi Risiko Banjir Rob Terpadu) menyajikan prakiraan risiko banjir rob harian untuk **608 desa/kelurahan di delapan kabupaten/kota pesisir Provinsi Lampung**. Warga dapat melihat risiko di sekitar lokasi mereka dan melaporkan genangan. Petugas dapat memeriksa laporan, sedangkan peneliti dapat mengakses arsip data.
+**SAIBAR** (Sistem Informasi Risiko Banjir Rob Terpadu) menyajikan prakiraan risiko banjir rob harian untuk **608 desa/kelurahan di delapan kabupaten/kota pesisir Provinsi Lampung**. Melalui sistem ini, warga dapat memantau tingkat risiko di sekitar lokasi dan melaporkan kejadian genangan, petugas dapat memverifikasi laporan masuk, serta peneliti dapat mengakses arsip data.
 
 ## Berkas pengumpulan
 
